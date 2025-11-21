@@ -17,8 +17,6 @@ Follow the main [README](https://github.com/danielpflorian/ComfyUI-WorkflowGener
 
 **Important:** `llama-cpp-python` is **required** for GGUF models (recommended). It must be installed separately based on your system configuration. It is not included in `requirements.txt` because it requires different installation methods for CPU, CUDA, and Metal.
 
-For detailed `llama-cpp-python` installation instructions, see [INSTALL_LLAMACPP.md](https://github.com/danielpflorian/ComfyUI-WorkflowGenerator/blob/main/INSTALL_LLAMACPP.md) in the main repository.
-
 ### Quick Install Options
 
 #### CPU Only (No GPU acceleration)
